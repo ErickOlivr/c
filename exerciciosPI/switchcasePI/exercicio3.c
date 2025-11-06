@@ -23,7 +23,7 @@ int main() {
     char opcao;
     double distancia, litrosCons, precoLitro, litrosTanque, resultado;
 
-    printf("\n--- Gestor de Frota: BusTour ---\n");
+    printf("\nGestor de Frota: BusTour\n");
         printf("(C) Custo da Viagem\n");
         printf("(M) Consumo Medio (km/L)\n");
         printf("(A) Autonomia Estimada\n");
@@ -54,7 +54,7 @@ int main() {
 
             resultado = calcularConsumoMedio(distancia, litrosCons);
             if (resultado == 0) {
-                printf("\nErro: Nao e possivel calcular com 0 litros.\n");
+                printf("\nErro\n");
             } else {
                 printf("\n>> O Consumo Medio foi: %.2f km/L\n", resultado);
             }
@@ -72,7 +72,7 @@ int main() {
 
             resultado = calcularAutonomiaEstimada(distancia, litrosCons, litrosTanque);
             if (resultado == 0) {
-                 printf("\nErro: Nao e possivel calcular com 0 litros de consumo base.\n");
+                 printf("\nErro\n");
             } else {
                 printf("\n>> A Autonomia Estimada e: %.2f km\n", resultado);
             }
@@ -90,7 +90,7 @@ int main() {
 
             resultado = calcularCustoPorKm(distancia, litrosCons, precoLitro);
             if (resultado == 0) {
-                printf("\nErro: Nao e possivel calcular com 0 km.\n");
+                printf("\nErro\n");
             } else {
                 printf("\n>> O Custo por Quilometro e: R$ %.2f por km\n", resultado);
             }

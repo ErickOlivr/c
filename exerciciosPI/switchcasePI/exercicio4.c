@@ -58,7 +58,7 @@ int main() {
                     break;
     
                 default:
-                    printf("\nERRO: Opcao invalida! Tente novamente.\n");
+                    printf("\nOpcao invalida! \n");
                     break;
         }
 
@@ -69,7 +69,7 @@ void calcularDivisaoIgual(double valorTotal) {
     
     double valorPorPessoa = valorTotal / 4.0;
     
-    printf("\n--- Resultado (Divisao Igual) ---\n");
+    printf("\n Resultado\n");
     printf("Estudante 1 paga: R$ %.2f\n", valorPorPessoa);
     printf("Estudante 2 paga: R$ %.2f\n", valorPorPessoa);
     printf("Estudante 3 paga: R$ %.2f\n", valorPorPessoa);
@@ -89,7 +89,7 @@ void calcularDivisaoProporcional(double valorTotal) {
     scanf("%lf", &p4);
 
     if (p1 < 0 || p2 < 0 || p3 < 0 || p4 < 0) {
-        printf("\nERRO: O percentual de consumo nao pode ser negativo.\n");
+        printf("\nERRO\n");
         return;
     }
 
