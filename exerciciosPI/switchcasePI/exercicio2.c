@@ -30,7 +30,7 @@ int main() {
     printf("Informe a medida: ");
     scanf("%lf",&medida);
 
-    printf("(K) Quilômetros para Milhas\n(M) Milhas para Quilômetros\n(Q) Quilogramas para Libras\n(P) Metros para Pés\n(S)Sair\nInforme que tipo de conversão você deseja: ");
+    printf("(K) Quilometros para Milhas\n(M) Milhas para Quilometros\n(Q) Quilogramas para Libras\n(P) Metros para Pes\n(S)Sair\n-----------------------------------\nInforme que tipo de conversao voce deseja: ");
     
     scanf("%s",&escolhaDeConversao);
 
